@@ -1,0 +1,114 @@
+Notebook[{Cell[
+BoxData[RowBox[{"(*"," ",RowBox[{"Matrix"," ","definition"}],"*)"}]],
+"Input",ExpressionUUID -> "1985b317-9db6-4adf-b058-43b77f2bd582"],Cell[
+BoxData[RowBox[
+{RowBox[{RowBox[{"Fii"," ","="," ",RowBox[{RowBox[{"(",RowBox[{"8","*",RowBox[{RowBox[
+{"t","^","2"}]," ","/"," ","9"}]}],")"}]," ","*"," ",RowBox[{"(",RowBox[{RowBox[{"n","^","2"}]," ","+"," ",RowBox[
+{"m","^","2"}]," ","-"," ",RowBox[{"n","*","m"}]}],")"}]}]}],";"}],"\n",StyleBox[
+RowBox[{"(*"," ",RowBox[{"Uncomment"," ","the"," ","expression"," ","for"," ","comparison"," "," ","of"," ","expansion"," ","up"," ","to"," ","quartic"," ","term"," ","vs"," ","expansion"," ","up"," ","to"," ","sextic"," ",RowBox[
+{"term","."," ","Fii"}]," ","is"," ","the"," ","same"," ","in"," ","both"," ","cases"}],"*)"}],
+FontWeight -> Plain],"\n",RowBox[{StyleBox["(*",FontWeight -> Plain],RowBox[{StyleBox[
+RowBox[{"Fjj"," ","="," ",RowBox[{RowBox[{"(",RowBox[{RowBox[{"t","^","2"}],"/","9"}],")"}],"*",RowBox[
+{"(",RowBox[{RowBox[{"3","*",RowBox[{"(",RowBox[{RowBox[{RowBox[{"n","^","2"}],"*",RowBox[
+{RowBox[{"(",RowBox[{"n"," ","-"," ","1"}],")"}],"^","2"}]}]," ","+"," ",RowBox[{RowBox[
+{"m","^","2"}],"*",RowBox[{RowBox[{"(",RowBox[{"m"," ","-"," ","1"}],")"}],"^","2"}]}]}],")"}]}]," ","-"," ",RowBox[
+{RowBox[{"(",RowBox[{RowBox[{"n","*",RowBox[{"(",RowBox[{"n"," ","-"," ","1"}],")"}]}]," ","+"," ",RowBox[
+{"m","*",RowBox[{"(",RowBox[{"m"," ","-"," ","1"}],")"}]}]}],")"}],"^","2"}]}],")"}]}]}],
+FontWeight -> Plain],StyleBox[";",FontWeight -> Plain],"\n","\n",StyleBox[RowBox[
+{"Fij"," ","="," ",RowBox[{RowBox[{"(",RowBox[{"2","*",RowBox[{RowBox[{"t","^","2"}],"/","9"}]}],")"}],"*",RowBox[
+{"(",RowBox[{RowBox[{"3","*",RowBox[{"(",RowBox[{RowBox[{RowBox[{"n","^","2"}],"*",RowBox[
+{"(",RowBox[{"n"," ","-"," ","1"}],")"}]}]," ","+"," ",RowBox[{RowBox[{"m","^","2"}],"*",RowBox[
+{"(",RowBox[{"m"," ","-"," ","1"}],")"}]}]}],")"}]}]," ","-"," ",RowBox[{RowBox[{"(",RowBox[
+{"n"," ","+"," ","m"}],")"}],"*",RowBox[{"(",RowBox[{RowBox[{"n","*",RowBox[{"(",RowBox[
+{"n"," ","-"," ","1"}],")"}]}]," ","+"," ",RowBox[{"m","*",RowBox[{"(",RowBox[{"m"," ","-"," ","1"}],")"}]}]}],")"}]}]}],")"}]}]}],
+FontWeight -> Plain],StyleBox[";",FontWeight -> Plain]}],StyleBox["*)",FontWeight -> Plain]}]}]],
+"Input",CellLabel -> "In[83]:= ",ExpressionUUID -> "e92d1d17-c198-4078-9a9c-15c5341f1ad9"],Cell[
+BoxData[
+""],"Input",CellLabel -> "In[85]:= ",ExpressionUUID -> "e303c98c-45e2-41b4-964d-711a6d547c64"],Cell[
+BoxData[
+RowBox[{RowBox[{"Fij"," ","="," ",RowBox[{RowBox[{RowBox[{"(",RowBox[{"2"," ","*"," ",RowBox[
+{"t","^","2"}]}],")"}]," ","/"," ","81"}]," ","*"," ",RowBox[{"(",RowBox[{RowBox[
+{"4","*",RowBox[{"m","^","4"}]}]," ","-"," ",RowBox[{"2","*",RowBox[{"m","^","3"}],"*","n"}]," ","+"," ",RowBox[
+{"6","*",RowBox[{"m","^","3"}]}]," ","-"," ",RowBox[{"3","*",RowBox[{"m","^","2"}],"*","n"}]," ","-"," ",RowBox[
+{"10","*",RowBox[{"m","^","2"}]}]," ","-"," ",RowBox[{"2","*","m","*",RowBox[{"n","^","3"}]}]," ","-"," ",RowBox[
+{"3","*","m","*",RowBox[{"n","^","2"}]}]," ","+"," ",RowBox[{"10","*","m","*","n"}]," ","+"," ",RowBox[
+{"4","*",RowBox[{"n","^","4"}]}]," ","+"," ",RowBox[{"6","*",RowBox[{"n","^","3"}]}]," ","-"," ",RowBox[
+{"10","*",RowBox[{"n","^","2"}]}]}],")"}]}]}],";"}]],"Input",CellLabel -> "In[86]:= ",
+ExpressionUUID -> "f9d0d514-6973-4b7a-a251-38e04dd9e4d4"],Cell[
+BoxData[RowBox[{RowBox[
+{"Fjj"," ","="," ",RowBox[{RowBox[{RowBox[{"(",RowBox[{"2"," ","*"," ",RowBox[{"t","^","2"}]}],")"}]," ","/"," ","729"}]," ","*"," ",RowBox[
+{"(",RowBox[{RowBox[{"4","*",RowBox[{"m","^","6"}]}]," ","+"," ",RowBox[{"12","*",RowBox[
+{"m","^","5"}]}]," ","-"," ",RowBox[{"11","*",RowBox[{"m","^","4"}]}]," ","-"," ",RowBox[
+{"4","*",RowBox[{"m","^","3"}],"*",RowBox[{"n","^","3"}]}]," ","-"," ",RowBox[{"6","*",RowBox[
+{"m","^","3"}],"*",RowBox[{"n","^","2"}]}]," ","+"," ",RowBox[{"15","*",RowBox[{"m","^","3"}],"*","n"}]," ","-"," ",RowBox[
+{"30","*",RowBox[{"m","^","3"}]}]," ","-"," ",RowBox[{"3","*",RowBox[{"m","^","2"}],"*",RowBox[
+{"n","^","3"}]}]," ","+"," ",RowBox[{"30","*",RowBox[{"m","^","2"}],"*",RowBox[{"n","^","2"}]}]," ","-"," ",RowBox[
+{"25","*",RowBox[{"m","^","2"}],"*","n"}]," ","+"," ",RowBox[{"25","*",RowBox[{"m","^","2"}]}]," ","-"," ",RowBox[
+{"25","*","m","*",RowBox[{"n","^","2"}]}]," ","+"," ",RowBox[{"25","*","m","*","n"}]," ","+"," ",RowBox[
+{"4","*",RowBox[{"n","^","6"}]}]," ","+"," ",RowBox[{"12","*",RowBox[{"n","^","5"}]}]," ","-"," ",RowBox[
+{"11","*",RowBox[{"n","^","4"}]}]," ","-"," ",RowBox[{"30","*",RowBox[{"n","^","3"}]}]," ","+"," ",RowBox[
+{"25","*",RowBox[{"n","^","2"}]}]}],")"}]}]}],";"}]],"Input",CellLabel -> "In[87]:= ",
+ExpressionUUID -> "b7953b70-30da-44c7-965e-6b01b379cf14"],Cell[
+BoxData[RowBox[{RowBox[
+{RowBox[{"FQ"," ","="," ",RowBox[{"{",RowBox[{RowBox[{"{",RowBox[{"Fii",","," ","Fij"}],"}"}],","," ",RowBox[
+{"{",RowBox[{"Fij",","," ","Fjj"}],"}"}]}],"}"}]}],";"}],"\n","\n",RowBox[{"(*"," ",RowBox[
+{"Analytical"," ","evaluation"}]," ","*)"}]}]],"Input",ExpressionUUID -> "1722848b-de11-4d44-823c-f3b3b1633641"],Cell[
+BoxData[
+RowBox[{RowBox[{"determinantF"," ","="," ",RowBox[{"Det","[","FQ","]"}]}],";"}]],
+"Input",CellLabel -> "In[90]:= ",ExpressionUUID -> "de6ba2f6-9adc-4bf0-8e14-a7b2a8147a53"],Cell[
+CellGroupData[
+{Cell[
+BoxData[RowBox[{"Simplify","[","determinantF","]"}]],"Input",CellLabel -> "In[91]:= ",
+ExpressionUUID -> "d0254d30-d30d-46d9-8488-85fdba277036"],Cell[
+BoxData[FractionBox[
+RowBox[{"4"," ","m"," ","n"," ",RowBox[{"(",RowBox[{RowBox[{"12"," ",SuperscriptBox[
+"m","5"]," ","n"}],"+",RowBox[{"4"," ",SuperscriptBox["m","4"]," ",RowBox[{"(",RowBox[
+{"5","+",RowBox[{"9"," ","n"}]}],")"}]}],"-",RowBox[{"40"," ",SuperscriptBox["n",
+"2"]," ",RowBox[{"(",RowBox[{RowBox[{"-","5"}],"+",RowBox[{"4"," ","n"}],"+",SuperscriptBox[
+"n","2"]}],")"}]}],"+",RowBox[{SuperscriptBox["m","2"]," ",RowBox[{"(",RowBox[{"200","-",RowBox[
+{"230"," ",SuperscriptBox["n","2"]}],"-",RowBox[{"48"," ",SuperscriptBox["n","3"]}]}],")"}]}],"-",RowBox[
+{SuperscriptBox["m","3"]," ",RowBox[{"(",RowBox[{"160","-",RowBox[{"163"," ","n"}],"+",RowBox[
+{"24"," ",SuperscriptBox["n","2"]}],"+",RowBox[{"24"," ",SuperscriptBox["n","3"]}]}],")"}]}],"+",RowBox[
+{"m"," ","n"," ",RowBox[{"(",RowBox[{RowBox[{"-","200"}],"+",RowBox[{"223"," ",SuperscriptBox[
+"n","2"]}],"+",RowBox[{"48"," ",SuperscriptBox["n","3"]}],"+",RowBox[{"12"," ",SuperscriptBox[
+"n","4"]}]}],")"}]}]}],")"}]," ",SuperscriptBox["t","4"]}],"6561"],StandardForm],
+"Output",CellLabel -> "Out[91]= ",ExpressionUUID -> "580df7c3-1f7e-4067-b816-be592258d5ec"]},
+Open],ExpressionUUID -> "dc2d595e-9f04-4bc6-b7ff-329e596564a9"],Cell[
+BoxData[RowBox[
+{"(*"," ",RowBox[{"Numerical"," ","evaluation"}]," ","*)"}]],"Input",CellLabel -> "In[92]:= ",
+ExpressionUUID -> "bd3ec49a-343b-43c8-9c6a-5dd677ed9484"],Cell[
+BoxData[{RowBox[{RowBox[
+{"nVal"," ","="," ","3"}],";"}],"\n",RowBox[{RowBox[{"mVal"," ","="," ","5"}],";"}],"\n",RowBox[
+{RowBox[{"tVal"," ","="," ","1.0"}],";"}]}],"Input",CellLabel -> "In[93]:= ",ExpressionUUID -> "c663994d-e039-46f0-a76a-f84973037460"],Cell[
+BoxData[
+{RowBox[{"\n",RowBox[{RowBox[{"FQnum"," ","="," ",RowBox[{RowBox[{"FQ"," ","/."," ",RowBox[
+{"{",RowBox[{RowBox[{"n"," ","\[Rule]"," ","nVal"}],","," ",RowBox[{"m"," ","\[Rule]"," ","mVal"}],","," ",RowBox[
+{"t"," ","\[Rule]"," ","tVal"}]}],"}"}]}]," ","//"," ","N"}]}],";"}]}],"\n",RowBox[
+{RowBox[{"DetFQnum"," ","="," ",RowBox[{"Det","[","FQnum","]"}]}],";"}]}],"Input",
+CellLabel -> "In[96]:= ",ExpressionUUID -> "909f4962-85db-4dae-bd19-c03630e3bc8e"],Cell[
+BoxData[
+""],"Input",CellLabel -> "In[98]:= ",ExpressionUUID -> "1d546bb6-4ea7-4ec0-8476-30602782f23e"],Cell[
+CellGroupData[
+{Cell[
+BoxData[{RowBox[{RowBox[{"Print","[",RowBox[{"\"\\nNumerical QFI matrix (n=\"",","," ","nVal",","," ","\", m=\"",","," ","mVal",","," ","\", t=\"",","," ","tVal",","," ","\"):\""}],"]"}],";"}],"\n",RowBox[
+{RowBox[{"Print","[",RowBox[{"MatrixForm","[","FQnum","]"}],"]"}],";"}]}],"Input",
+CellLabel -> "In[99]:= ",ExpressionUUID -> "e65da1c1-31f6-4cc8-adae-9341f822fcbb"],Cell[
+BoxData[
+InterpretationBox[RowBox[{"\"\\nNumerical QFI matrix (n=\"","\[InvisibleSpace]","3","\[InvisibleSpace]","\", m=\"","\[InvisibleSpace]","5","\[InvisibleSpace]","\", t=\"","\[InvisibleSpace]","1.`","\[InvisibleSpace]","\"):\""}],
+SequenceForm["\nNumerical QFI matrix (n=",3,", m=",5,", t=",1.`,"):"],Editable -> False],
+StandardForm],"Print",ExpressionUUID -> "57a93ee4-5d55-49cb-b506-a3a36a6955ef"],Cell[
+BoxData[
+TagBox[RowBox[{"(","\[NoBreak]",GridBox[{{"16.88888888888889`","53.48148148148148`"},{"53.48148148148148`","224.50205761316872`"}},
+RowSpacings -> 1,ColumnSpacings -> 1,RowAlignments -> Baseline,ColumnAlignments -> Center],"\[NoBreak]",")"}],
+Function[BoxForm`e$,MatrixForm[BoxForm`e$]]],StandardForm],"Print",ExpressionUUID -> "55d5206b-88e8-48a8-8d7e-41efd893c48b"]},
+Open],ExpressionUUID -> "f4611d73-7553-40d3-9301-d554b03926ab"],Cell[
+CellGroupData[
+{Cell[
+BoxData[{RowBox[{RowBox[{"Print","[","\"\\nNumerical determinant:\"","]"}],";"}],"\n",RowBox[
+{RowBox[{"Print","[","DetFQnum","]"}],";"}]}],"Input",CellLabel -> "In[101]:= ",ExpressionUUID -> "7ef933ee-2ff3-4511-bc21-2d97ba0f967f"],Cell[
+BoxData[
+"\"\\nNumerical determinant:\"",StandardForm],"Print",ExpressionUUID -> "913e605c-2eb7-45a3-bde0-fd9ad1db6bdf"],Cell[
+BoxData[
+"931.3214449016922`",StandardForm],"Print",ExpressionUUID -> "bf11116b-6caf-409a-93a4-81ecd050061c"]},
+Open],ExpressionUUID -> "3b83a1a3-2108-415e-8d03-fd22f264c3d5"]},StyleDefinitions -> "Default.nb",
+FrontEndVersion -> "14.3 for Wolfram Cloud 1.75 (November 15, 2025)"]
